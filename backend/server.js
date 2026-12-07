@@ -6,6 +6,8 @@ import { connectDB } from "./lib/db.js";
 const app = express();
 const PORT = process.env.PORT || 5000;
 
+app.use(express.json());
+
 // authentification
 app.use("/api/auth", authRoutes);
 
